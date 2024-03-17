@@ -19,7 +19,8 @@ Welcome to the 7376212IT265_microservices_using_golang wiki!
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/8d065686-3b9a-4b6c-8e09-59348b405292)
 
 6 => Testing helloWorld message in server with port 8080
-![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/af9d78d3-114d-412e-a26e-135fbb9d7b73)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/63800039-fbeb-43e8-bf07-93e492fe9088)
+
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/af4edbfc-8e5d-45d4-a8c8-4cd9cc2016e2)
 
 
