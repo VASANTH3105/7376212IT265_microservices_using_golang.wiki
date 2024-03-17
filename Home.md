@@ -1,6 +1,6 @@
 ## Welcome to the 7376212IT265_microservices_using_golang wiki!
 
-# 1 => Created a repo with the repo-name "7376212IT265_microservices_using_golang"
+## 1 => Created a repo with the repo-name "7376212IT265_microservices_using_golang"
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/29148810-91a1-4954-92fb-5052fdb13eb2)
 
 
