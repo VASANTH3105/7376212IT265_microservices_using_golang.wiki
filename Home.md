@@ -46,5 +46,7 @@
 ## 12 => Git remote repo 
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/19181bf4-9193-416d-828f-227d07447287)
 
+## 13 => Successfully pushed in Git remote repo
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/3760c65e-12d8-477e-8284-693ca5a9f7bb)
 
 
