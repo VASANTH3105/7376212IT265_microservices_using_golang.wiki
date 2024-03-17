@@ -23,8 +23,22 @@
 
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/af4edbfc-8e5d-45d4-a8c8-4cd9cc2016e2)
 
+## 7 => Docker image build.
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/36c1d3f1-4614-4fe7-ba9b-e7b8b94586cd)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/ad0c1427-7a21-441e-a174-e55be4aee2f1)
+
+## 8 => Docker image multistage
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/25fc086a-8845-478a-983b-5799a4b63f85)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/c641f75b-9173-43c3-a618-78435ea88534)
+
+## 9 => Docker Login
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/c1dac395-e9b6-465b-8db7-21caadcabbde)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/106f9299-d8fa-4580-ac6b-271014486566)
+
 ## 7 => Pushing images in DockerHub (repo)
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/a5115856-fc6a-47f6-94df-bcbf00138ae2)
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/529af448-22e9-418e-8892-ca9d57e72d3d)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/91a4d5e6-ce40-4d99-b2d1-db238d5192b5)
+
 
 
