@@ -7,6 +7,8 @@ Welcome to the 7376212IT265_microservices_using_golang wiki!
 
 
 3 => Download Golang std version
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/dd1483b6-eccd-43da-87dc-8a688a3ae337)
+
 
 4 => Download Postman 
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/e7121a85-5bb7-4467-86e4-7c775a70e3e4)
