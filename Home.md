@@ -25,4 +25,6 @@
 
 ## 7 => Pushing images in DockerHub (repo)
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/a5115856-fc6a-47f6-94df-bcbf00138ae2)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/529af448-22e9-418e-8892-ca9d57e72d3d)
+
 
