@@ -6,7 +6,7 @@ Welcome to the 7376212IT265_microservices_using_golang wiki!
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/53d6e84e-5ec1-4b4e-82e8-05dc03979a36)
 
 
-3 => Download Golang std version
+3 => Download Golang std version and set up in your local system.
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/dd1483b6-eccd-43da-87dc-8a688a3ae337)
 
 
