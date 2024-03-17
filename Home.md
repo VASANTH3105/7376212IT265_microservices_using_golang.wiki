@@ -40,5 +40,11 @@
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/529af448-22e9-418e-8892-ca9d57e72d3d)
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/91a4d5e6-ce40-4d99-b2d1-db238d5192b5)
 
+## 11 => Git pull & merge
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/10b97c6d-e00a-40ab-80ac-fcd6a933de97)
+
+## 12 => Git remote repo 
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/19181bf4-9193-416d-828f-227d07447287)
+
 
 
