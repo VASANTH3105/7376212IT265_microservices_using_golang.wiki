@@ -25,7 +25,7 @@
 
 ## 7 => Docker image build.
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/fb03d899-1af6-45bb-bde1-f3b6d33f8137)
-![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/ad0c1427-7a21-441e-a174-e55be4aee2f1)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/81153e2b-9cdf-41fa-b1c2-805d8248b861)
 
 ## 8 => Docker image multistage
 ![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/25fc086a-8845-478a-983b-5799a4b63f85)
