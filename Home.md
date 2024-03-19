@@ -67,7 +67,18 @@
 ### 16.1 => Create a directory in your local system
 >>go mod init hello
 ### 16.2 => Write a main function to call remote module function first specify your remote module repo path in your import area.
+To fetch the external library run this command
 >>go mod tidy
+### 16.2 => Your go.mod is updated:
+>>require github.com/softchris/math v0.2.0
+### 16.3 => External library functions are imported in your local system
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/4ef91612-4e3b-4772-b153-1362ced5d276)
+### 16.4 => This is Go’s way of keeping track of how to build the app by referencing to the go module 
+### 16.5 => Run you file
+>>go run <file_name>.go (In my case exeExternal.go)
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/0dd96a10-70cf-47a1-89e8-0eea3858f07d)
+
+
 
 
 
