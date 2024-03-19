@@ -60,6 +60,14 @@
 ### Output:
 ##    Hi, VASANTH. Welcome to GoLang one credit course!
 
-## 16 => 
+## 16 => Program for accessing the external module [Important concept]
+### 16.0 => Create an external repo, code some math functions and create an go.mod file and push it in remote repository
+![image](https://github.com/VASANTH3105/7376212IT265_microservices_using_golang/assets/122204153/33d9d181-91bc-42a9-8107-87c12adf2d1f)
+
+### 16.1 => Create a directory in your local system
+>>go mod init hello
+### 16.2 => Write a main function to call remote module function first specify your remote module repo path in your import area.
+>>go mod tidy
+
 
 
